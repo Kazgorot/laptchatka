@@ -242,8 +242,11 @@ h2 em{font-style:italic;color:var(--amber-deep)}
 .final .hero-actions{justify-content:center;margin-bottom:40px}
 .disclaimer{font-size:.78rem;opacity:.62;max-width:60ch;margin:0 auto}
 
-footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:34px 0;font-size:.85rem}
-.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}
+footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:56px 0;font-size:.85rem}
+.footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:16px}
+.footer-brand{font-weight:800;color:rgba(242,250,252,.85)}
+.footer-others-title{font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;color:rgba(242,250,252,.45);margin-bottom:9px}
+.footer-others-links{display:flex;gap:8px 22px;flex-wrap:wrap}
 .footer-inner a{color:var(--amber-soft);text-decoration:none;font-weight:600}
 .footer-inner a:hover{text-decoration:underline}
 
@@ -565,8 +568,15 @@ footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:34px 0;fo
 
 <footer>
   <div class="container footer-inner">
-    <div>© AltayEco · травы с Алтая</div>
-    <div><a href="https://kazgorot.github.io/osina/" target="_blank" rel="noopener">Кора осины</a> · <a href="https://www.wildberries.ru/catalog/212949914/detail.aspx" target="_blank" rel="noopener">Наш магазин на Wildberries</a></div>
+    <div class="footer-brand">© AltayEco · травы с Алтая</div>
+    <div class="footer-others">
+      <div class="footer-others-title">Другие наши товары:</div>
+      <div class="footer-others-links">
+        <a href="https://kazgorot.github.io/osina/" target="_blank" rel="noopener">Кора осины</a>
+        <a href="https://kazgorot.github.io/detox/" target="_blank" rel="noopener">Детокс</a>
+      </div>
+    </div>
+    <div><a href="https://www.wildberries.ru/catalog/212949914/detail.aspx" target="_blank" rel="noopener">Наш магазин на Wildberries</a></div>
   </div>
 </footer>
 
