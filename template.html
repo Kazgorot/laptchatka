@@ -103,10 +103,17 @@ nav a:hover{opacity:1}
 .hero-deco small{opacity:.8;font-size:.78rem}
 @media (max-width:760px){.hero-deco{display:none}}
 
-.stats{background:var(--green-950);color:var(--cream);padding:34px 0}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center}
-.stat b{display:block;font-family:var(--serif);font-size:1.9rem;color:var(--amber-soft);line-height:1.15}
-.stat span{font-size:.85rem;opacity:.75}
+.marquee{background:var(--green-950);color:var(--amber-soft);padding:14px 0;overflow:hidden;white-space:nowrap}
+.marquee-track{display:inline-flex;animation:marquee 26s linear infinite}
+.marquee-track span{font-weight:700;font-size:.88rem;letter-spacing:.22em;text-transform:uppercase;padding:0 28px;position:relative}
+.marquee-track span::after{content:"✦";position:absolute;right:-8px;opacity:.6}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.stats{background:var(--green-950);color:var(--cream);padding:14px 0 64px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.stat{background:rgba(247,242,232,.05);border:1px solid rgba(232,161,61,.22);border-radius:20px;padding:34px 26px;text-align:center;transition:transform .35s,border-color .35s,background .35s}
+.stat:hover{transform:translateY(-6px);border-color:var(--amber);background:rgba(232,161,61,.08)}
+.stat b{display:block;font-family:var(--serif);font-weight:900;font-size:clamp(2rem,3.4vw,2.8rem);color:var(--amber);line-height:1}
+.stat span{display:block;margin-top:10px;font-size:.82rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:rgba(247,242,232,.75)}
 @media (max-width:760px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:24px}}
 
 .sec{padding:110px 0}
@@ -319,6 +326,13 @@ footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:34px 0;fo
   </div>
 </section>
 
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Лапчатка белая</span><span>Сбор на Алтае</span><span>Экстракт корня 450 мг</span><span>Скидка 66%</span><span>Рейтинг 4,9</span><span>Контроль первого вскрытия</span>
+    <span>Лапчатка белая</span><span>Сбор на Алтае</span><span>Экстракт корня 450 мг</span><span>Скидка 66%</span><span>Рейтинг 4,9</span><span>Контроль первого вскрытия</span>
+  </div>
+</div>
+
 <section class="stats">
   <div class="container stats-grid">
     <div class="stat reveal"><b>4,9 ★</b><span>рейтинг · 257 оценок</span></div>
@@ -437,7 +451,7 @@ footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:34px 0;fo
   <div class="container prod-grid">
     <div class="prod-visual reveal">
       <span class="discount-badge">−66%</span>
-      <img src="{{IMG:card}}" alt="Цветки лапчатки белой и прозрачные капсулы с экстрактом" loading="lazy">
+      <img src="{{IMG:jarbg}}" alt="Лапчатка белая, экстракт — банка 60 капсул" loading="lazy">
       <span class="rate-badge">★ 4,9 · 257 оценок</span>
     </div>
     <div class="prod-info">
