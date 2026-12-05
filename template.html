@@ -55,15 +55,13 @@ header.scrolled{background:rgba(11,46,34,.92);backdrop-filter:blur(14px);padding
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream)}
 .logo img{height:46px;width:auto;display:block;flex:none}
-.logo-name{font-family:var(--serif);font-weight:700;font-size:1.35rem;letter-spacing:.02em}
-.logo-sub{font-size:.68rem;letter-spacing:.32em;text-transform:uppercase;opacity:.75}
 nav{display:flex;gap:26px}
 nav a{color:var(--cream);text-decoration:none;font-weight:600;font-size:.92rem;opacity:.85;transition:opacity .3s}
 nav a:hover{opacity:1}
 .header-cta{background:var(--amber);color:var(--green-950);padding:11px 22px;border-radius:100px;font-weight:800;text-decoration:none;font-size:.9rem;white-space:nowrap;transition:transform .3s,box-shadow .3s;box-shadow:0 8px 24px rgba(232,161,61,.35)}
 .header-cta:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(232,161,61,.45)}
 @media (max-width:900px){nav{display:none}.header-cta{padding:9px 16px;font-size:.82rem}}
-@media (max-width:560px){.logo img{height:38px}.logo-name{font-size:1.1rem}}
+@media (max-width:560px){.logo img{height:38px}}
 
 .hero{min-height:100svh;display:flex;align-items:center;color:var(--white);overflow:hidden;background:var(--green-950)}
 .hero-bg{position:absolute;inset:-50px;background:url("{{IMG:hero}}") center/cover no-repeat;animation:heroZoom 26s ease-in-out infinite alternate;will-change:transform}
@@ -284,8 +282,7 @@ footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:34px 0;fo
 <header id="siteHeader">
   <div class="container header-inner">
     <a class="logo" href="#top" aria-label="AltayEco — травы с Алтая">
-      <img src="{{IMG:logo}}" alt="AltayEco">
-      <span><span class="logo-name">AltayEco</span><br><span class="logo-sub">травы с Алтая</span></span>
+      <img src="{{IMG:logo}}" alt="AltayEco — травы с Алтая">
     </a>
     <nav>
       <a href="#about">Знакомство</a>
