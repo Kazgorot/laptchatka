@@ -197,15 +197,18 @@ h2 em{font-style:italic;color:var(--amber-deep)}
 .crosslink a:hover{border-bottom-style:solid}
 @media (max-width:920px){.prod-grid{grid-template-columns:1fr;gap:44px}.prod-visual{max-width:430px;margin:0 auto;transform:rotate(0)}}
 
-.usage{background:var(--cream);padding:90px 0}
-.usage-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:48px}
-.usage-card{background:var(--white);border-radius:22px;padding:28px 24px;text-align:center;box-shadow:0 10px 30px rgba(7,35,26,.07);transition:transform .4s}
-.usage-card:hover{transform:translateY(-6px)}
-.usage-num{width:46px;height:46px;margin:0 auto 14px;border-radius:50%;background:var(--green-900);color:var(--amber-soft);font-family:var(--serif);font-weight:900;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
-.usage-card b{display:block;margin-bottom:6px;font-size:1rem}
-.usage-card span{font-size:.86rem;color:var(--ink-soft)}
-@media (max-width:900px){.usage-grid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:540px){.usage-grid{grid-template-columns:1fr}}
+.usage{background:var(--cream);padding:90px 0;position:relative;overflow:hidden}
+.usage-bg{position:absolute;right:-30px;bottom:-70px;width:min(44vw,500px);pointer-events:none;user-select:none}
+.usage-bg img{width:100%;display:block;mix-blend-mode:multiply;opacity:.45;filter:saturate(.95)}
+.usage-strip{position:relative;margin-top:48px;background:linear-gradient(135deg,var(--green-950),var(--green-900) 55%,var(--green-600));border-radius:26px;padding:46px 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;box-shadow:0 24px 60px rgba(7,35,26,.28)}
+.usage-cell{text-align:center;padding:0 12px;position:relative}
+.usage-cell+.usage-cell::before{content:"";position:absolute;left:-12px;top:14%;height:72%;width:1px;background:rgba(243,198,126,.28)}
+.usage-num{font-family:var(--serif);font-weight:900;font-size:2.9rem;line-height:1;color:var(--amber-soft)}
+.usage-num i{font-style:normal;font-size:1.5rem;margin-left:2px}
+.usage-cell b{display:block;margin-top:12px;color:#fffdf8;font-size:1.02rem}
+.usage-cell span{display:block;margin-top:5px;font-size:.85rem;color:rgba(255,253,248,.65)}
+@media (max-width:920px){.usage-strip{grid-template-columns:repeat(2,1fr);gap:32px 18px}.usage-cell:nth-child(3)::before{display:none}.usage-bg{opacity:.6;width:60vw}}
+@media (max-width:540px){.usage-strip{grid-template-columns:1fr;gap:30px;padding:38px 22px}.usage-cell+.usage-cell::before{display:none}.usage-cell{padding:0}}
 
 .care{background:var(--cream-2)}
 .care-grid{display:grid;grid-template-columns:1fr .92fr;gap:60px;align-items:center}
@@ -363,10 +366,6 @@ footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:34px 0;fo
           <span class="play"><svg viewBox="0 0 12 12" fill="#07231a"><path d="M2.5 1.5v9l7.5-4.5z"/></svg></span>
           Смотреть
         </button>
-        <span class="art-badge plain">
-          <span class="ico"><svg viewBox="0 0 12 12" fill="#fffdf8"><path d="M6 1 7.5 4.3 11 4.8 8.5 7.2 9.1 10.7 6 9 2.9 10.7 3.5 7.2 1 4.8 4.5 4.3z"/></svg></span>
-          Традиция фитотерапии
-        </span>
       </div>
     </div>
   </div>
@@ -461,7 +460,6 @@ footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:34px 0;fo
         <a class="btn btn-dark" href="https://www.wildberries.ru/catalog/212949914/detail.aspx" target="_blank" rel="noopener">Купить на WB</a>
         <button class="btn btn-outline" data-modal="productModal">Подробнее</button>
       </div>
-      <p class="crosslink reveal d3">Также в линейке AltayEco: <a href="https://kazgorot.github.io/osina/" target="_blank" rel="noopener">кора осины в таблетках</a> — 100% прессованная кора без добавок.</p>
     </div>
   </div>
 </section>
@@ -472,11 +470,12 @@ footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:34px 0;fo
       <div class="kicker" style="justify-content:center">Способ приёма</div>
       <h2>Как принимать <em>лапчатку белую</em></h2>
     </div>
-    <div class="usage-grid">
-      <div class="usage-card reveal"><div class="usage-num">2</div><b>раза в день</b><span>утром и вечером</span></div>
-      <div class="usage-card reveal d1"><div class="usage-num">1</div><b>капсула</b><span>450 мг экстракта корня</span></div>
-      <div class="usage-card reveal d2"><div class="usage-num">30</div><b>минут до еды</b><span>запивая водой</span></div>
-      <div class="usage-card reveal d3"><div class="usage-num">30</div><b>дней курса</b><span>одной банки хватает на месяц</span></div>
+    <div class="usage-bg" aria-hidden="true"><img src="{{IMG:jar}}" alt="" loading="lazy"></div>
+    <div class="usage-strip">
+      <div class="usage-cell reveal"><div class="usage-num">2<i>×</i></div><b>раза в день</b><span>утром и вечером</span></div>
+      <div class="usage-cell reveal d1"><div class="usage-num">1</div><b>капсула 450 мг</b><span>экстракт корня лапчатки</span></div>
+      <div class="usage-cell reveal d2"><div class="usage-num">30</div><b>минут до еды</b><span>запивая водой</span></div>
+      <div class="usage-cell reveal d3"><div class="usage-num">30</div><b>дней курса</b><span>одной банки хватает на месяц</span></div>
     </div>
   </div>
 </section>
