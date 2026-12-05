@@ -195,9 +195,7 @@ h2 em{font-style:italic;color:var(--amber-deep)}
 .crosslink a:hover{border-bottom-style:solid}
 @media (max-width:920px){.prod-grid{grid-template-columns:1fr;gap:44px}.prod-visual{max-width:430px;margin:0 auto;transform:rotate(0)}}
 
-.usage{background:var(--cream);padding:90px 0;position:relative;overflow:hidden}
-.usage-bg{position:absolute;right:-30px;bottom:-70px;width:min(44vw,500px);pointer-events:none;user-select:none}
-.usage-bg img{width:100%;display:block;mix-blend-mode:multiply;opacity:.45;filter:saturate(.95)}
+.usage{background:var(--cream);padding:90px 0}
 .usage-strip{position:relative;margin-top:48px;background:linear-gradient(135deg,var(--green-950),var(--green-900) 55%,var(--green-600));border-radius:26px;padding:46px 28px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;box-shadow:0 24px 60px rgba(7,35,26,.28)}
 .usage-cell{text-align:center;padding:0 12px;position:relative}
 .usage-cell+.usage-cell::before{content:"";position:absolute;left:-12px;top:14%;height:72%;width:1px;background:rgba(243,198,126,.28)}
@@ -205,7 +203,7 @@ h2 em{font-style:italic;color:var(--amber-deep)}
 .usage-num i{font-style:normal;font-size:1.5rem;margin-left:2px}
 .usage-cell b{display:block;margin-top:12px;color:#fffdf8;font-size:1.02rem}
 .usage-cell span{display:block;margin-top:5px;font-size:.85rem;color:rgba(255,253,248,.65)}
-@media (max-width:920px){.usage-strip{grid-template-columns:repeat(2,1fr);gap:32px 18px}.usage-cell:nth-child(3)::before{display:none}.usage-bg{opacity:.6;width:60vw}}
+@media (max-width:920px){.usage-strip{grid-template-columns:repeat(2,1fr);gap:32px 18px}.usage-cell:nth-child(3)::before{display:none}}
 @media (max-width:540px){.usage-strip{grid-template-columns:1fr;gap:30px;padding:38px 22px}.usage-cell+.usage-cell::before{display:none}.usage-cell{padding:0}}
 
 .care{background:var(--cream-2)}
@@ -439,7 +437,7 @@ footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:34px 0;fo
   <div class="container prod-grid">
     <div class="prod-visual reveal">
       <span class="discount-badge">−66%</span>
-      <img src="{{IMG:jar}}" alt="Лапчатка белая, экстракт — 60 капсул по 450 мг" loading="lazy">
+      <img src="{{IMG:card}}" alt="Цветки лапчатки белой и прозрачные капсулы с экстрактом" loading="lazy">
       <span class="rate-badge">★ 4,9 · 257 оценок</span>
     </div>
     <div class="prod-info">
@@ -467,7 +465,6 @@ footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:34px 0;fo
       <div class="kicker" style="justify-content:center">Способ приёма</div>
       <h2>Как принимать <em>лапчатку белую</em></h2>
     </div>
-    <div class="usage-bg" aria-hidden="true"><img src="{{IMG:jar}}" alt="" loading="lazy"></div>
     <div class="usage-strip">
       <div class="usage-cell reveal"><div class="usage-num">2<i>×</i></div><b>раза в день</b><span>утром и вечером</span></div>
       <div class="usage-cell reveal d1"><div class="usage-num">1</div><b>капсула 450 мг</b><span>экстракт корня лапчатки</span></div>
@@ -598,7 +595,7 @@ footer{background:var(--green-950);color:rgba(250,246,236,.65);padding:34px 0;fo
   <div class="modal-card">
     <button class="modal-close" data-close-modal>✕</button>
     <div class="pop-grid">
-      <div class="pop-photo"><img src="{{IMG:jar}}" alt="Лапчатка белая, экстракт — банка 60 капсул"></div>
+      <div class="pop-photo"><img src="{{IMG:jarbg}}" alt="Лапчатка белая, экстракт — банка 60 капсул"></div>
       <div>
         <h3>Лапчатка белая, экстракт</h3>
         <div class="modal-price"><span class="now">508 ₽</span><span class="old">1 500 ₽</span></div>
